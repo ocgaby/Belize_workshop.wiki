@@ -1,6 +1,5 @@
-Welcome to the Belize_workshop wiki!
 
-# NOC Modelling Workshop Wiki:
+## Welcome to the NOC Modelling Workshop Wiki!
 
 ### Topics covered:
 * Build NEMO and XIOS in a docker container

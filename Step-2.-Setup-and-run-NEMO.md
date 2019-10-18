@@ -14,16 +14,16 @@
      docker run -v $HOME/Belize_workshop:/Belize_workshop -t -i jelt/nemocompile:firsttry /bin/bash
 
 
-3. To run NEMO we need two executables: nemo.exe (the hydrodynamic model) and xios_server.exe (to handle input and output). These can either be downloaded into a controlled and compatible docker environment or built from scratch (see build NEMO instructions).
+2.3. To run NEMO we need two executables: nemo.exe (the hydrodynamic model) and xios_server.exe (to handle input and output). These can either be downloaded into a controlled and compatible docker environment or built from scratch (see build NEMO instructions).
 
 	Copy the compiled executables to the run directory::
-``
-	cd /Belize_workshop/RUN_NEMO/EXP_demo
 
-	wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/nemo.exe
-	wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/xios_server.exe
-``
-4. Run!
+     cd /Belize_workshop/RUN_NEMO/EXP_demo
+     
+     wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/nemo.exe
+     wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/xios_server.exe
+
+2.4. Run!
 
 
 ## If you encounter issues executing point 3.

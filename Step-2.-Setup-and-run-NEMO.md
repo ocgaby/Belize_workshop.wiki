@@ -16,14 +16,14 @@
 
 **2.3.** To run NEMO we need two executables: ``nemo.exe`` (the hydrodynamic model) and ``xios_server.exe`` (to handle input and output). These can either be downloaded into a controlled and compatible docker environment or built from scratch (see build NEMO instructions).
 
-	Copy the compiled executables to the run directory::
+Copy the compiled executables to the run directory::
 
      cd /Belize_workshop/RUN_NEMO/EXP_demo
      
      wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/nemo.exe
      wget ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/nemo_executables/xios_server.exe
 
-**2.4.** Run the model!
+**2.4.** Get Domain And Forcing Files or make sure you have them already
 To run NEMO we need a number of essential files.
 These files can all be downloaded into the target "EXP"eriment directory
 
@@ -39,15 +39,13 @@ Files required in the EXP directory::
 
 ---
 
-
-
-Copy all the preprepared necessary files from an FTP site::
+If you don't have them already you can copy all the preprepared necessary files from an FTP site::
 
 	cd /Belize_workshop/RUN_NEMO/EXP_demo
 
 	wget -nH --cut-dirs=4 --no-parent --recursive ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/EXP_demo/
 
-Make sure exectuatables are executable::
+** 2.5.** Make sure exectuatables are executable::
 
 	chmod a+rx nemo.exe
 	chmod a+rx xios_server.exe

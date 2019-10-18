@@ -26,7 +26,7 @@
 2.4. Run!
 
 
-## If you encounter issues executing point 3.
+## If you encounter issues executing point 2.3.
 You may need to add the user to the docker group::
 
 $ sudo usermod -aG docker $USER

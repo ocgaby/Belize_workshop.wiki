@@ -14,9 +14,6 @@ To run NEMO we need two executables: ``nemo.exe`` (the hydrodynamic model) and `
 Obtain built executables
 ========================
 
-*(Doesn't work yet... Need to put wget into Docker. Otherwise use favourite ftp
-client outside of docker)*
-
 First create a compatible docker environment that matches the environment in which the executables were built (~424Mb)::
 
 	docker pull debian:jessie

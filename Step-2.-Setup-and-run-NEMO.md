@@ -50,12 +50,13 @@ If you don't have them already you can copy all the preprepared necessary files 
 
 
 **2.5.** Run the model! 
+
 Make sure exectuatables are executable::
 
 	chmod a+rx nemo.exe
 	chmod a+rx xios_server.exe
 
-Submit (e.g. on a quad-core machine)::
+Submit your run (e.g. on a quad-core machine)::
 
 	cd /Belize_workshop/RUN_NEMO/EXP_demo
 	mpirun -n 3 ./nemo.exe : -n 1 ./xios_server.exe

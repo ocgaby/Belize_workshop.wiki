@@ -1,7 +1,7 @@
 
 ## This section covers how to setup and run a NEMO tide and surge model in a docker container
 
-2.1. We first have to set up a project space (called Belize_workshop) and obtain the necessary files:
+**2.1.** We first have to set up a project space (called Belize_workshop) and obtain the necessary files:
      
      echo $HOME
      cd $HOME
@@ -14,7 +14,7 @@
      docker run -v $HOME/Belize_workshop:/Belize_workshop -t -i jelt/nemocompile:firsttry /bin/bash
 
 
-2.3. To run NEMO we need two executables: nemo.exe (the hydrodynamic model) and xios_server.exe (to handle input and output). These can either be downloaded into a controlled and compatible docker environment or built from scratch (see build NEMO instructions).
+2.3. To run NEMO we need two executables: ``nemo.exe`` (the hydrodynamic model) and ``xios_server.exe`` (to handle input and output). These can either be downloaded into a controlled and compatible docker environment or built from scratch (see build NEMO instructions).
 
 	Copy the compiled executables to the run directory::
 

@@ -49,7 +49,8 @@ If you don't have them already you can copy all the preprepared necessary files 
 	wget -nH --cut-dirs=4 --no-parent --recursive ftp://livftp01.nerc-liv.ac.uk/noc/Belize_workshop/data/EXP_demo/
 
 
-** 2.5.** Make sure exectuatables are executable::
+**2.5.** Run the model! 
+Make sure exectuatables are executable::
 
 	chmod a+rx nemo.exe
 	chmod a+rx xios_server.exe

@@ -1,4 +1,4 @@
-Here we can either build our own nemo executables or we can checkout a pre-build
+## Here we can either build our own nemo executables or we can checkout a pre-build
 version. However we first have to set up a project space (called ``Belize_workshop``) and obtain necessary files::
 
 	cd $HOME

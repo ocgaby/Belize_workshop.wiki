@@ -1,7 +1,7 @@
 
 ## This section covers how to setup and run a NEMO tide and surge model in a docker container
 
-1. We first have to set up a project space (called Belize_workshop) and obtain the necessary files:
+We first have to set up a project space (called Belize_workshop) and obtain the necessary files:
      echo $HOME
      cd $HOME
      git clone https://github.com/NOC-MSM/Belize_workshop.git

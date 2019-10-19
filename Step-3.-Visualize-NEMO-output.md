@@ -4,7 +4,7 @@ NEMO outputs are **netCDF files**
 They can be visualized using different software i.e. **ncview**, **IDV** (<https://www.unidata.ucar.edu/software/netcdf/docs/>) or data analysis tools **R**, **MATLAB**, **IDL**, **PYTHON**.
 
 To use the PYTHON script for plotting NEMO diagnostics, first build
-the python environment, or check out the built executables from DockerHub. Alternative you can install **miniconda** on your laptop <https://docs.conda.io/en/latest/miniconda.html>
+the python environment, or check out the built executables from DockerHub. 
 
 *At present (20 Sept) the python environment is about 3Gb...*
 
@@ -12,8 +12,8 @@ the python environment, or check out the built executables from DockerHub. Alter
 Take a clone of the workshop repository if you have not already, putting it
  somewhere like
 ``$HOME``::
-    cd $HOME
-git clone https://github.com/NOC-MSM/Belize_workshop.git
+     cd $HOME
+     git clone https://github.com/NOC-MSM/Belize_workshop.git
 
 ###  Build PYTHON3 environment
 

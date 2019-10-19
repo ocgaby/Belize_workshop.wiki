@@ -4,7 +4,7 @@ NEMO outputs are **netCDF files**
 They can be visualized using different software i.e. **ncview**, **IDV** (<https://www.unidata.ucar.edu/software/netcdf/docs/>) or data analysis tools **R**, **MATLAB**, **IDL**, **PYTHON**.
 
 To use the PYTHON script for plotting NEMO diagnostics, first build
-the python environment, or check out the built executables from DockerHub.
+the python environment, or check out the built executables from DockerHub. Alternative you can install **miniconda** on your laptop <https://docs.conda.io/en/latest/miniconda.html>
 
 *At present (20 Sept) the python environment is about 3Gb...*
 

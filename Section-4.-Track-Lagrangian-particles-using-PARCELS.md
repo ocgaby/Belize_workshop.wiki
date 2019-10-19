@@ -18,8 +18,8 @@ Go to: <https://docs.conda.io/en/latest/miniconda.html>
 
 Download Linux python 3.7 64 bit miniconda install file. Save it into the *Belize_workshop* folder.
 
-Then open the NEMO container::
-On the PowerShell terminal with Docker running
+On the PowerShell terminal with Docker running open the NEMO container::
+
 
      docker pull debian:jessie
      docker pull jelt/nemocompile:firsttry

@@ -12,7 +12,7 @@
 
 **B)** Otherwise we can modify the Docker container used to compile NEMO to work with PARCELS:
  
-Got to: <https://docs.conda.io/en/latest/miniconda.html>
+Go to: <https://docs.conda.io/en/latest/miniconda.html>
 
 Download Linux python 3.7 64 bit miniconda install file. Save it into the *Belize_workshop* folder.
 
@@ -35,6 +35,9 @@ Install PARCELS::
 
      conda create -n py3_parcels -c conda-forge python=3 parcels jupyter cartopy ffmpeg
 
+Activate the python environment for PARCELS
+
+     conda activate py3_parcels
 
 ## 4.2 Run PARCELS
 After completing **A)** or **B)** you can run PARCELS:

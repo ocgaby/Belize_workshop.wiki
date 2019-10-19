@@ -15,7 +15,7 @@ Take a clone of the workshop repository if you have not already, putting it
     cd $HOME
 git clone https://github.com/NOC-MSM/Belize_workshop.git
 
-####  Build PYTHON3 environment
+###  Build PYTHON3 environment
 
 Using a Docker instance install miniconda3 and then python modules for PARCELS
 as follows::
@@ -35,7 +35,7 @@ Run docker instance::
      cd /Belize_workshop/PYTHON_TOOLS
 
 
-#### Checkout built executables
+### Checkout built executables
 
 *(Doesn't work yet...)*
 If the above is not very interesting and you want to get on with running python,

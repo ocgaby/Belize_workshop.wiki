@@ -35,7 +35,7 @@ Install PARCELS::
      conda create -n py3_parcels -c conda-forge python=3 parcels jupyter cartopy ffmpeg
 
 
-** Run PARCELS!** ::
+**Run PARCELS!** ::
 After completing **A)** or **B)** you can run PARCELS:
 
      cd /Belize_workshop/PYTHON_TOOLS/PARCELS_DEMO

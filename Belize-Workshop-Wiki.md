@@ -1,5 +1,5 @@
 
-## Welcome to the NOC Modelling Workshop Wiki!
+## Welcome to the NOC Modelling Workshop
 
 ### Topics covered:
 * Build NEMO and XIOS in a docker container

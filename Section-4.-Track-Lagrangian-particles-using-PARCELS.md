@@ -2,6 +2,7 @@
 "Is a set of Python classes and methods to create customisable particle tracking simulations using output from Ocean Circulation models. Parcels can be used to track passive and active particulates such as water, plankton, plastic and fish."
 <http://oceanparcels.org/>
 
+## Install PARCELS
 
 **A)** If you have installed PARCELS before hand following the instructions on the webpage, you just need to start the *Anaconda Powershell prompt* and activate the python environment::
      
@@ -35,7 +36,7 @@ Install PARCELS::
      conda create -n py3_parcels -c conda-forge python=3 parcels jupyter cartopy ffmpeg
 
 
-**Run PARCELS!** ::
+## Run PARCELS!::
 After completing **A)** or **B)** you can run PARCELS:
 
      cd /Belize_workshop/PYTHON_TOOLS/PARCELS_DEMO

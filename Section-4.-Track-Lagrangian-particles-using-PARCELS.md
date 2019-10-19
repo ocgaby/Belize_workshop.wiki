@@ -1,3 +1,42 @@
 **PARCELS (Probably A Really Computationally Efficient Lagrangian Simulator)** 
 "Is a set of Python classes and methods to create customisable particle tracking simulations using output from Ocean Circulation models. Parcels can be used to track passive and active particulates such as water, plankton, plastic and fish."
 <http://oceanparcels.org/>
+
+
+**A)** If you have installed PARCELS before hand following the instructions on the webpage, you just need to start the *Anaconda Powershell prompt* and activate the python environment::
+     
+     source $HOME/miniconda3/bin/activate py3_parcels  # Linux / macOS
+     activate py3_parcels                              # Windows
+
+
+**B)** Otherwise we can modify the Docker container used to compile NEMO to work with PARCELS:
+ 
+Got to: <https://docs.conda.io/en/latest/miniconda.html>
+
+Download Linux python 3.7 64 bit miniconda install file. Save it into the *Belize_workshop* folder.
+
+Then open the NEMO container::
+
+
+Install Miniconda:
+
+     bash Miniconda3-latest-Linux-x86_64.sh
+
+Activate conda::
+
+     eval "$(/root/miniconda3/bin/conda shell.bash hook)"
+
+Update conda install::
+
+     conda update conda
+
+Install PARCELS::
+
+     conda create -n py3_parcels -c conda-forge python=3 parcels jupyter cartopy ffmpeg
+
+
+Run PARCELS::
+
+     cd /Belize_workshop/PYTHON_TOOLS/PARCELS_DEMO
+     python tinyBelize_Parcels.py
+

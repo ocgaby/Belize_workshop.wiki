@@ -63,7 +63,7 @@ Submit your run (e.g. on a quad-core machine)::
 
 
 
-### If you encounter issues executing point 2.3.
+### *If you encounter issues executing point 2.3.
 You may need to add the user to the docker group::
 
 $ sudo usermod -aG docker $USER
